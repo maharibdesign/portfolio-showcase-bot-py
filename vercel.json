@@ -1,4 +1,5 @@
 {
+  "version": 2,  
   "functions": {
     "api/bot.py": {
       "runtime": "python@3.9"
@@ -9,5 +10,6 @@
       "src": "/api/bot",
       "dest": "/api/bot.py"
     }
-  ]
+  ],
+  "installCommand": "pip install -r requirements.txt"
 }
